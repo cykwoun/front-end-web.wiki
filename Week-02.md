@@ -4,7 +4,7 @@ My website was designed to feel like an Apple product launch, with the actual pr
 
 Sitemap + user flow
 
-![alt](https://drive.google.com/file/d/1WVcNEgzRKNz7MtZqA6gpO_iIb0PYVWi0/view?usp=sharing)
+[image](https://drive.google.com/file/d/1WVcNEgzRKNz7MtZqA6gpO_iIb0PYVWi0/view?usp=sharing)
 
 # Experiment
 [Link to p5js](https://editor.p5js.org/sk13043/full/TeDhZi91h)
