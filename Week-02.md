@@ -6,6 +6,10 @@ Sitemap + user flow
 
 [image](https://drive.google.com/file/d/1WVcNEgzRKNz7MtZqA6gpO_iIb0PYVWi0/view?usp=sharing)
 
+Wireframe
+
+[image](https://drive.google.com/file/d/1YjgWPOHc8o1WmD_t4hzSUmxbf5hSE_oE/view?usp=sharing)
+
 # Experiment
 [Link to p5js](https://editor.p5js.org/sk13043/full/TeDhZi91h)
 
