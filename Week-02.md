@@ -1,5 +1,10 @@
 # Field Notes
 
+My website was designed to feel like an Apple product launch, with the actual product revealed at the very end. Thinking about the visitor's experience made me realize that scrolling can be a form of navigation and storytelling. I used large text and spacing to build suspense, while the links at the bottom give visitors different paths to explore. I also realized that what seems obvious to me as the designer might not be clear to someone visiting the website for the first time.
+
+# Experiment
+[Link to p5js](https://editor.p5js.org/sk13043/full/TeDhZi91h)
+
 # Interesting Example of Navigation
 
 [text](https://a24films.com/)
