@@ -2,6 +2,10 @@
 
 My website was designed to feel like an Apple product launch, with the actual product revealed at the very end. Thinking about the visitor's experience made me realize that scrolling can be a form of navigation and storytelling. I used large text and spacing to build suspense, while the links at the bottom give visitors different paths to explore. I also realized that what seems obvious to me as the designer might not be clear to someone visiting the website for the first time.
 
+sitemap + user flow
+
+<img width="1122" height="716" alt="Screenshot 2026-09-22 at 1 24 46 AM" src="https://github.com/user-attachments/assets/60fa48e7-3ece-4eeb-a47e-16fe65f64064" />
+
 # Experiment
 [Link to p5js](https://editor.p5js.org/sk13043/full/TeDhZi91h)
 
