@@ -3,7 +3,7 @@ I tried using GitHub Desktop and VS Code together, but I wasn’t able to fully 
 
 Even though I got stuck on that part, I learned how to use VS Code and GitHub Desktop separately. I got more comfortable opening files, editing code in VS Code, and understanding how repositories and files are organized in GitHub.
 
-For the visual exercises, I made two different p5.js interpretations:
+For the visual exercises, I built on my Week 2 exercise and developed it further into two different p5.js interpretations:
 [ex1](https://editor.p5js.org/sk13043/full/cLOdq1IdB)
 [ex2](https://editor.p5js.org/sk13043/full/q39kMwkwz)
 
