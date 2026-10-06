@@ -1,4 +1,4 @@
-# Field notes
+![alt](url)# Field notes
 
 [repository to my work](https://github.com/cykwoun/front_end_web_exercise)
 
@@ -14,3 +14,12 @@ With less available space, the single-column structure can keep the same reading
 
 # Inspired
 
+[World Affairs](https://worldaffairs.se/#art)
+
+This website is an official website of a record label called World Affairs, which is Yung Lean’s independent record label, and it brings together his music, art, merchandise, and tour dates.
+
+What caught my attention was how World Affairs uses tables to organize art, music, merchandise, and tour dates. Each item becomes a row, with related information lined up across columns. This encourages you to scan and compare things rather than focus on one large image.
+
+The layout also creates an interesting sequence: a financial ticker and a row of world clocks appear before the creative work, making the page feel like a business information board. Below that, open space separates the navigation and illustration from the dense tables.
+
+On a narrow screen, some columns disappear. For example, the Art section hides its location column. The layout changes which information gets priority, rather than simply shrinking everything. 
