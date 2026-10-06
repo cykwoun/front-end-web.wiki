@@ -1,6 +1,6 @@
 # Field notes
 
-Week 04 work: 
+[repository to my work](https://github.com/cykwoun/front_end_web_exercise)
 
 For this composition, I arranged PC Music releases as a collection that unfolds vertically. The oversized logo dominates the opening, while the navigation occupies a much smaller space above it. This establishes an order of attention: first the identity of the market, then the individual objects inside it. The empty space beneath the logo creates a pause before the products begin.
 
