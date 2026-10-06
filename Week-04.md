@@ -1,6 +1,6 @@
-![alt](url)# Field notes
+# Field notes
 
-[repository to my work](https://github.com/cykwoun/front_end_web_exercise)
+[Repository for my work](https://github.com/cykwoun/front_end_web_exercise)
 
 For this composition, I arranged PC Music releases as a collection that unfolds vertically. The oversized logo dominates the opening, while the navigation occupies a much smaller space above it. This establishes an order of attention: first the identity of the market, then the individual objects inside it. The empty space beneath the logo creates a pause before the products begin.
 
@@ -16,7 +16,7 @@ With less available space, the single-column structure can keep the same reading
 
 [World Affairs](https://worldaffairs.se/#art)
 
-This website is an official website of a record label called World Affairs, which is Yung Lean’s independent record label, and it brings together his music, art, merchandise, and tour dates.
+This website is the official website of a record label called World Affairs, which is Yung Lean’s independent record label, and it brings together his music, art, merchandise, and tour dates.
 
 What caught my attention was how World Affairs uses tables to organize art, music, merchandise, and tour dates. Each item becomes a row, with related information lined up across columns. This encourages you to scan and compare things rather than focus on one large image.
 
