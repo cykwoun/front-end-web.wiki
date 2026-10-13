@@ -1,3 +1,5 @@
+# FILED NOTES
+
 For my midterm project, I decided to redesign the Michel Majerus website, focusing on creating a more engaging and visually experimental experience that reflects the artist's work.
 
 I wanted the landing page to feel less like a traditional website and more like an interactive visual space. I experimented with oversized typography, circular elements, and overlapping compositions inspired by Majerus's use of bold imagery and graphic elements.
