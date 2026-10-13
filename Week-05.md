@@ -1,4 +1,4 @@
-# FILED NOTES
+# Field notes
 
 For my midterm project, I decided to redesign the Michel Majerus website, focusing on creating a more engaging and visually experimental experience that reflects the artist's work.
 
