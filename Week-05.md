@@ -9,3 +9,7 @@ The website is organized into four main sections: Visit, Explore, Michel Majerus
 I'm still experimenting with how the landing page could respond to different screen sizes and how the interactive elements might work once I start building it with HTML and CSS.
 
 [presentation](https://www.figma.com/design/2WB9GsgDAZPxeyKPbZAuXZ/micehlmajerus?node-id=0-1&t=8dnvwmZAw4KX19xg-1)
+
+# Final Product
+
+[FINAL PRODUCT]([https://cykwoun.github.io/front_end_web_exercise/michel-majerus/](https://cykwoun.github.io/front_end_web_exercise/michel-majerus/?utm_source=chatgpt.com))
