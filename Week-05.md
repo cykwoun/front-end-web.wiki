@@ -12,4 +12,4 @@ I'm still experimenting with how the landing page could respond to different scr
 
 # Final Product
 
-[FINAL PRODUCT](https://cykwoun.github.io/front_end_web_exercise/michel-majerus/?utm_source=chatgpt.com#explore)
+[FINAL PRODUCT](https://cykwoun.github.io/front_end_web_exercise/michel-majerus/)
