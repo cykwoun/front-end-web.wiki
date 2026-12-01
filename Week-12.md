@@ -28,4 +28,4 @@ The main design challenge was deciding how much information to display. The firs
 
 # DESIGN PRESENTATION
 
-[text](https://www.figma.com/proto/R8JGsVE3nKQRY7ZmpDtFWG/Untitled?node-id=1-101&viewport=481%2C147%2C0.06&t=6q8hg054FZUisQxm-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1)
+[PRESENTATION](https://www.figma.com/proto/R8JGsVE3nKQRY7ZmpDtFWG/Untitled?node-id=1-101&viewport=481%2C147%2C0.06&t=6q8hg054FZUisQxm-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1)
